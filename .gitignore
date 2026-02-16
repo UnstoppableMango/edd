@@ -1,0 +1,8 @@
+.direnv/
+.envrc
+.vscode/*
+!.vscode/extensions.json
+.zed/*
+*.test
+/result
+bin/
